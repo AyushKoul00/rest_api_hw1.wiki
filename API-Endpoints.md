@@ -1,4 +1,4 @@
-This page contains the list of endpoints in the REST API and their description.
+This page contains the list of endpoints in this String Manipulation REST API and their description.
 
 # Welcome Message
 * **Path**: `/`
