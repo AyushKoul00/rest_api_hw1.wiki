@@ -7,17 +7,3 @@ The base URL for all endpoints is:
 http://localhost:8080
 ```
 Ensure the API server is running and accessible at this address before making requests.
-
-## Endpoints
-### Welcome Message
-* **Path**: `/`
-* **Method**: `GET`
-* **Description**: Displays a welcome message for the API.
-* **Response Content-Type**: `text/plain`, `text/html` (based on `Accept` header)
-
-### Convert to Uppercase
-* **Path**: `/upper`
-* **Method**: `GET`
-* **Query Parameter**: `word` (string to convert)
-* **Description**: Converts the provided string to uppercase.
-* **Response Content-Type**: `text/plain`
