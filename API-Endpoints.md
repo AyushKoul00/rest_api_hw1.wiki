@@ -1,1 +1,0 @@
-This holds a comprehensive list of the API endpoints and their functionality in this project.
