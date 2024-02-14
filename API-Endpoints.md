@@ -1,4 +1,3 @@
-# API Endpoints
 ## Welcome Message
 * **Path**: `/`
 * **Method**: `GET`
